@@ -1,0 +1,22 @@
+.navbar{
+    
+    background: pink;
+    padding: 0 50px;
+}
+
+.navbar ul{
+    height: 60px;
+    display: flex;
+    align-items: center;
+}
+
+.navbar ul li{
+    list-style: none;
+    margin-right: 70px;
+}
+
+.navbar ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+}

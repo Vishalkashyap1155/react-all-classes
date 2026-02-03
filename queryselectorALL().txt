@@ -1,0 +1,23 @@
+queryselectorALL() 
+YE STATIC HOATA H LIVE NAHI.
+FOR LOOP IS BEST BECUASE ITS GIVE NODELIST.
+
+children or childNOde me major difference to ye h ki children only element deta h 
+or childNode element text comments bhi return kartah or isliy Ui me children is the best.
+
+if (!li || !list.contains(li)) return;
+ye line agar list me li nhi h or li nhi h to ye condition true ho jaygi . lekin ye kha use karte h .
+
+event ko bottom se top ki taraf search karta .
+
+preventDefault() ka use browser default behviour ko rokne or apne control me karne ke liye use karte h.
+
+button.addEventLIstener("click", ()=>{
+preventDefault();  //page reload nhi hoga.
+savedata()
+})
+
+Event delegation kya hota hai aur Todo app me kyu use hota hai?
+ye delegation revive karwa do ye technical word slip hogaya.
+
+event deligation matlab uske parent pr event lagana or fir child ko handel karna.

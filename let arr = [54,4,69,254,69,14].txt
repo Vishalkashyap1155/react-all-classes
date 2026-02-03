@@ -1,0 +1,5 @@
+let arr = [54,4,69,254,69,14]
+
+let newArr = arr.reduce((pre,cur) => pre + cur)
+
+console.log(newArr);

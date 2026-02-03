@@ -1,0 +1,27 @@
+let orders = [
+  { user: "Aman", amount: 200, status: "completed" },
+  { user: "Riya", amount: 150, status: "pending" },
+  { user: "Aman", amount: 300, status: "completed" },
+  { user: "Neha", amount: 500, status: "completed" },
+  { user: "Riya", amount: 100, status: "completed" }
+];
+
+let complete = orders.reduce((pre, curr)=>{
+
+if(curr.status == "completed"){
+
+if(!pre[curr.user]){
+pre[curr.user] = curr.amount
+}else{
+pre[curr.user] = pre[curr.user] + curr.amount;
+
+}
+
+
+
+
+}
+
+return pre
+
+},{})

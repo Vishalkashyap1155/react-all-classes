@@ -1,0 +1,46 @@
+let crReading = prompt("enter here your current reading");
+let prReading = prompt("enter here your previous reading");
+
+while(crReading < prReading){
+prReading = prompt("enter here your previous reading you cant enter lower reading to your current reading");
+
+}
+
+let units = crReading - prReading;
+let charges = null
+
+if(units > 0){
+
+if(units > 0 && units <= 100 ){
+let slab_1 = units
+charges = slab_1 * 5
+}
+
+
+if(units > 101 && units <= 200 ){
+charges = 100 * 5;
+let slab_2 = units - 100;
+charges = slab_2 * 7 + charges
+}
+
+if(units > 201 && units <= 400 ){
+charges = 100 * 5;
+charges = charges + 100 * 7;
+let slab_3 = units - 200;
+charges = slab_3 * 8.5 + charges
+}
+
+if(units > 400 ){
+charges = 100 * 5;
+charges = charges + 100 * 7;
+charges = charges + 200 * 8.5;
+
+let slab_4 = units - 400;
+charges = slab_4 * 10 + charges
+}
+
+
+
+}
+
+console.log(charges);

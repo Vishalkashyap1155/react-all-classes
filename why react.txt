@@ -1,0 +1,53 @@
+why react ?
+ 1. react is a library.
+we can use state which means that once we update the state variable, it changes axross the page 
+we can split our app into multiple components and reuse those components
+react uses a virtual DOM to effiecientyl uptae the UI which is better than updating content using DOM Manipulation
+
+debugging and maintainance is easy.
+
+
+
+App.js me apne code ko likhte h ye ek special type ka code hota h . jsx bolte h
+jsx?
+ye dikhta to html ki Tarah lekin ye convert hota h javascript me.
+
+1 video me h topic jo tha intro duction tha thoda explain kiya ki component kya h propkya h
+state kya h npm pakage kya h extention install karwai rafce ke naam se or import export kuch bhi change karte h to wo component me change hota h.
+
+
+ react redux graphql react native snippets 
+
+es7 react redux react navtive snippets
+2. component props and jsx.
+vite se new aap banai.
+app.jsx hamara entry poin hota h.
+jsx sikha
+prop sikha or use kiya
+inline style ka use kiya.
+
+3. hooks and state in react.
+
+4. use effect hook.
+
+5. useRef hook.
+
+6. conditional rendering.
+
+7. display the cards.
+
+8. event in react. 
+
+9. Todo list App usig react.
+
+10. react router.
+
+11 use context hook
+
+12. use memo hook
+
+13. use callback hook
+
+14. handling forms + connecting
+
+15 learn redux.

@@ -1,0 +1,45 @@
+
+
+for(let i = 1; i <= 5; i++ ){
+let pattern = "";
+let space = ""
+for(let k = 5; i < k; k-- ){
+space = space + " ";
+}
+
+for(let j = 1; j <= i; j++){
+pattern = pattern + "* "
+}
+console.log(space + pattern)
+}
+
+
+for(let i = 1; i <= 5; i++ ){
+let pattern = "";
+let store = "";
+for(let s = 1; s <= 5 - i; s++){
+store = store + " ";
+}
+
+for(let p = 1; p <= 2*i - 1; p++){
+pattern = pattern + "*"
+}
+
+console.log(store + pattern)
+
+}
+
+
+
+for(let i = 1; i<=5 ; i++){
+let pattern= "";
+
+for(let s = 1; s <= 5 - i; s++){
+
+}
+}
+
+
+let el = document.getElementsByClassName("logo")[0]
+let copy = el.cloneNode(true);
+document.body.appendChild(copy)

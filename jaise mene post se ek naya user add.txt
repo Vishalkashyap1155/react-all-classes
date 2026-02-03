@@ -1,0 +1,6 @@
+jaise mene post se ek naya user add kiya to 4 varible post kiye the lekin jo database me mene nhi bhe jaise isactive to wo by-default false ho gaya creatAt bhi automatic ho gaya to aisa kyo kya h post me aisa ki jo data mene bheja nhi wo auto kaise ho gaya?
+
+
+put update kiya jaise menen age nhi dali user update me to purane user ki jo age thi wahi considered ho gayi to aisa kyo? data null save nhi hota kya put update se kya kya cheeze over right hoti h?
+
+or me mockapi me patch update nhi kar pa rha ? kyo or patch update se hota kya h

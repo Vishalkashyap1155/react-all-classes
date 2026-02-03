@@ -1,0 +1,16 @@
+function getdata(data,nextdata){
+setTimeout(()=>{
+console.log("this is your data", data)
+
+},1000)
+if(nextdata){
+nextdata()
+}
+};
+console.log("getting your data.....")
+getdata("hello",()=>
+{ console.log("getting your data.....")
+getdata("india",()=>{
+console.log("getting your data.....")
+getdata("how are your")
+})});

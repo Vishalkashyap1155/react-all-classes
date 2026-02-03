@@ -1,0 +1,28 @@
+🔹 ADVANCED TOPICS PLAN (STEP BY STEP)
+1️⃣ Map / Filter / Reduce
+
+Transform arrays → map
+
+Filter arrays → filter
+
+Aggregate → reduce
+
+2️⃣ Find / Some / Every
+
+First match → find
+
+Check condition → some / every
+
+3️⃣ Advanced array manipulations
+
+Flatten nested arrays → flat
+
+Merge / remove duplicates → Set + spread
+
+Sort arrays → sort with compare function
+
+4️⃣ Frequency / Counting objects
+
+Count occurrences of elements → {} or Map
+
+Group by property

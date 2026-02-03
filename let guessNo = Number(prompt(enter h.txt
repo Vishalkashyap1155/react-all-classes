@@ -1,0 +1,124 @@
+let guessNo = Number(prompt("enter here any no. i have to check it how many there even no. on them"));
+
+let totalofeven = 0
+for (let i =0; i <= guessNo; i++ ){
+if(i%2 == 0){
+console.log(`after enter the digit ${guessNo} in which ${i}`);
+totalofeven = totalofeven + i;
+}
+}
+
+console.log("total of that even no. is", totalofeven)
+
+
+let guessNo = Number(prompt("enter here any no."));
+
+let table = null
+for (let i =1; i <= 10; i++ ){
+
+table = guessNo * i;
+console.log(`${guessNo} * ${i} = ${table}`)
+}
+
+
+let guessNo = Number(prompt("enter here any no."));
+let reversethat = guessNo;
+
+for (let i =1; i <= guessNo; i++ ){
+
+console.log(reversethat);
+reversethat --;
+}
+
+
+let input = Number(prompt("enter any no. here"));
+while(input < 0 || input == "NaN"){
+console.log("please enter a valid and greater than 0 number")
+}
+
+console.log("you enter this number", input);
+
+
+
+let input = Number(prompt("enter any no. here"));
+
+for (let i = 1; i <= input; i++){
+
+if( i % 3 == 0 || i % 5 == 0){
+console.log(i)
+}
+}
+
+let input = Number(prompt("enter any no. here"));
+
+for (let i = 1; i <= input; i++){
+
+
+if(i%3 ==0 && i%5 == 0){
+console.log("fizzbuzz")
+}else{
+
+if(i%3 == 0 ){
+console.log("fizz")
+}
+else
+if(i%5 == 0 ){
+console.log("buzz")
+}
+else{
+console.log(i)
+}
+}
+}
+
+
+let input = prompt("enter here your sentences");
+
+let vowels = 0;
+
+for (let i = 0; i < input.length; i++){
+ if(
+input[i] == "a" ||
+input[i] == "e" ||
+input[i] == "i" ||
+input[i] == "o" ||
+input[i] == "u" ||
+input[i] == "A" ||
+input[i] == "E" ||
+input[i] == "I" ||
+input[i] == "O" ||
+input[i] == "U" 
+){
+vowels ++;
+}
+}
+
+console.log("total vowels = ", vowels)
+
+
+let input = prompt("enter here your string");
+let reverse = "";
+
+for(let i = 0; i < input.length; i++){
+reverse = input[i] + reverse 
+}
+
+console.log(reverse);
+
+
+let input = prompt("enter the input here").toLowerCase();
+let reverse = "";
+
+for(let i = 0; i < input.length; i++){
+reverse = input[i] + reverse;
+}
+
+if(input === reverse){
+console.log(input," is palidrome")
+}else{
+console.log(input," is not palidrome")
+}
+
+
+
+

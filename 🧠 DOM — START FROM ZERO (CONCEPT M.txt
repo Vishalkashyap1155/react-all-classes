@@ -1,0 +1,146 @@
+🧠 DOM — START FROM ZERO (CONCEPT MODE)
+1️⃣ DOM KYA HAI? (MOST IMPORTANT)
+🔹 DOM = Document Object Model
+
+Browser HTML ko string ki tarah use nahi karta.
+Wo HTML ko tree of objects me convert karta hai — DOM.
+
+<html>
+  <body>
+    <h1>Hello</h1>
+    <p>World</p>
+  </body>
+</html>
+
+
+Browser ke andar ye aise hota hai:
+
+Document
+ └── html
+     └── body
+         ├── h1
+         │   └── "Hello"
+         └── p
+             └── "World"
+
+
+👉 Har cheez ek object hai
+
+2️⃣ DOM ≠ HTML (CONFUSION CLEAR)
+HTML	DOM
+Static text file	Live object tree
+Server se aata	Browser banata
+Change nahi hota	JS se change hota
+document.body.append("Hi");
+
+
+👉 HTML file change nahi hui
+👉 DOM change ho gaya
+
+3️⃣ DOM TREE BASICS
+
+DOM ek tree structure hai:
+
+Parent
+
+Child
+
+Sibling
+
+Important terms
+
+Root node → document
+
+Parent node
+
+Child nodes
+
+Leaf nodes
+
+4️⃣ NODE KYA HOTA HAI? (VERY IMPORTANT)
+
+DOM me sab kuch Node hota hai:
+
+Element node (<div>)
+
+Text node ("Hello")
+
+Comment node (<!-- -->)
+
+Document node
+
+Node Types
+Node	nodeType
+Element	1
+Text	3
+Document	9
+document.nodeType // 9
+
+
+👉 Text bhi node hota hai (ye log miss kar dete hain)
+
+5️⃣ ELEMENT KYA HOTA HAI?
+
+👉 Element = ek specific type ka Node
+
+Sirf HTML tags
+
+Text nahi
+
+<p>Hello</p>
+
+
+<p> → Element node
+
+"Hello" → Text node
+
+p.nodeType // 1
+p.firstChild.nodeType // 3
+
+6️⃣ NODE vs ELEMENT (CONFUSION KHATAM)
+Node	Element
+Sab kuch	Sirf tags
+Text include	Text exclude
+nodeType hota	nodeType = 1
+
+👉 Rule:
+Har element node hota hai, har node element nahi hota
+
+
+7️⃣ DOM OBJECTS REAL HOTE HAIN
+
+DOM nodes JS objects hote hain:
+
+const h1 = document.querySelector("h1");
+
+h1.style.color = "red";
+h1.customProp = 123;
+
+
+👉 Browser internally handle karta hai
+
+8️⃣ LIVE DOM KYA HOTA HAI?
+
+DOM live hota hai:
+
+document.body.innerHTML += "<p>New</p>";
+
+
+Tree turant update ho jaata hai.
+
+
+🧠 MENTAL MODEL (YAAD RAKHO)
+
+Browser HTML → DOM Tree
+JS → DOM objects manipulate karta hai
+Screen → DOM ka visual result
+
+⏭️ NEXT LESSON
+
+Agle step me hum padhenge:
+
+👉 childNodes vs children
+👉 Text nodes ka real impact
+👉 parentNode vs parentElement
+
+Ye wahi jagah hai jahan 99% log confuse hote hain.

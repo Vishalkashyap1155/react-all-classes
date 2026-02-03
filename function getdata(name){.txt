@@ -1,0 +1,218 @@
+function getdata(name){ 
+return new Promise((resolve , reject)=>{
+setTimeout(()=>{
+resolve(`successfully done : ${name}`)
+},5000)
+}) 
+}
+
+let names = ["vishal", "ronak", "akshay", "raj", "sonia"];
+
+async function get(){
+
+try{
+for(let name of names){
+if(name === "vishal"){
+throw new Error(`${name} is not qualify`)
+}else{
+let result = await getdata(name);
+console.log(result)
+
+}
+}
+
+}catch(error){
+
+console.log("Error",error.message)
+}
+
+
+}
+
+
+
+
+
+function getname(name){
+return new Promise((resolve, reject)=>{
+setTimeout(()=>{
+resolve(`successfully done : ${name} is qualify`)
+},5000)
+})
+
+}
+
+let names = ["vishal", "raj", "rohan", "akshay", "vijay","ramesh"]
+
+async function get(){
+
+for(let name of names){
+try{
+if(name === "vishal"){
+throw new Error (`${name} is not qualify`)
+}else{
+let result = await getname(name);
+console.log(result)
+}
+}
+catch(error){
+console.log("Error : ", error.message)
+}
+}
+}
+
+
+
+
+function getname(name){
+return new Promise((resolve, reject)=>{
+setTimeout(()=>{
+resolve(`successfully done : ${name} is qualify`)
+},5000)
+})
+
+}
+
+let names = ["vishal", "raj", "rohan", "akshay", "vijay","ramesh"]
+
+async function get(){
+
+
+try{
+let promises = names.map(name => getname(name));
+let result = await Promise.all(promises)
+console.log(result)
+
+}
+catch(error){
+console.log("Error : ", error.message)
+}
+
+}
+
+
+function getname(name){
+return new Promise((resolve, reject)=>{
+setTimeout(()=>{
+resolve(`successfully done : ${name} is qualify`)
+},5000)
+})
+
+}
+
+let names = ["vishal", "raj", "rohan", "akshay", "vijay","ramesh"]
+
+async function get(){
+
+
+try{
+let promises = names.map(name => getname(name));
+let result = await Promise.all(promises)
+console.log(result)
+
+}
+catch(error){
+console.log("Error : ", error.message)
+}
+
+}
+
+
+function getname(name){
+return new Promise((resolve, reject)=>{
+setTimeout(()=>{
+resolve(`successfully done : ${name} is qualify`)
+},5000)
+})
+
+}
+
+let names = ["vishal", "raj", "rohan", "akshay", "vijay","ramesh"]
+
+async function get(){
+
+
+try{
+let promises = names.map(name => getname(name));
+let result = await Promise.all(promises)
+console.log(result)
+
+}
+catch(error){
+console.log("Error : ", error.message)
+}
+
+}
+
+
+function getname(name){
+return new Promise((resolve, reject)=>{
+setTimeout(()=>{
+resolve(`successfully done : ${name} is qualify`)
+},5000)
+})
+
+}
+
+let names = ["vishal", "raj", "rohan", "akshay", "vijay","ramesh"]
+
+async function get(){
+
+
+try{
+let promises = names.map(name => getname(name));
+let result = await Promise.all(promises)
+console.log(result)
+
+}
+catch(error){
+console.log("Error : ", error.message)
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+function getname(name){
+return new Promise((resolve, reject)=>{
+setTimeout(()=>{
+if(name === "vishal"){
+reject(new Error(`Error : ${name} is not qualify`))
+}else{
+resolve(`successfully done : ${name} is qualify`)
+}
+
+},5000)
+})
+
+}
+
+let names = ["vishal", "raj", "rohan", "akshay", "vijay","ramesh"]
+
+async function get(){
+
+
+let promises = names.map(name => getname(name));
+let result = await Promise.allSettled(promises)
+
+result.forEach(item =>{
+
+if(item.status === "fulfilled"){
+console.log(item.value)
+}else{
+console.log(item.reason.message)
+}
+
+})
+
+
+
+}
